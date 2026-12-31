@@ -158,7 +158,7 @@ Interactive web game with a clean, responsive UI.
 ### <img src="https://api.iconify.design/lucide/activity.svg?color=%2360A5FA" width="20" height="20" align="absmiddle" /> Stats &amp; Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NaBo-00/NaBo-00/output/github-metrics.svg" alt="GitHub Metrics" />
+  <img src="https://raw.githubusercontent.com/NaBo-00/NaBo-00/metrics/github-metrics.svg" alt="GitHub Metrics" />
 </p>
 
 <p align="center">
