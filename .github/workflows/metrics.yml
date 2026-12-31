@@ -9,6 +9,8 @@ on:
     branches:
       - main
       - master
+    paths-ignore:
+      - "github-metrics.svg"
 
 jobs:
   github-metrics:
@@ -22,7 +24,7 @@ jobs:
           filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: ${{ github.repository_owner }}
-          committer_branch: metrics
+          committer_branch: main
           base: header, activity, repositories, metadata
           config_timezone: Europe/Berlin
           plugin_languages: yes

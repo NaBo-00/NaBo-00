@@ -31,7 +31,7 @@
 
 ### <img src="https://api.iconify.design/lucide/user.svg?color=%2360A5FA" width="20" height="20" align="absmiddle" /> About Me
 
-<img align="right" width="220" alt="Coding &amp; UI Illustration" src="./coding.svg" />
+<img align="right" width="220" alt="Coding &amp; UI Illustration" src="./coding.svg?v=2" />
 
 <p>
   <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; Currently working as a <strong>System &amp; Software Engineer</strong> with a strong focus on <strong>AI</strong> and <strong>UX/UI</strong><br/>
@@ -158,7 +158,7 @@ Interactive web game with a clean, responsive UI.
 ### <img src="https://api.iconify.design/lucide/activity.svg?color=%2360A5FA" width="20" height="20" align="absmiddle" /> Stats &amp; Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NaBo-00/NaBo-00/metrics/github-metrics.svg" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
 </p>
 
 <p align="center">
