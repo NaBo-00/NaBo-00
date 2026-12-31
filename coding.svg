@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="165" viewBox="0 0 230 165" role="img" aria-label="Coding & UI Illustration">
+  <defs>
+    <style>
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .pulse2 { animation: pulse 2.4s ease-in-out 0.8s infinite; }
+      .pulse3 { animation: pulse 2.4s ease-in-out 1.6s infinite; }
+      .blink { animation: blink 1s step-end infinite; }
+      .float { animation: float 4s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle desk line -->
+  <line x1="12" y1="148" x2="218" y2="148" stroke="#334155" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Left Monitor (UI / Design) -->
+  <rect x="18" y="34" width="90" height="66" rx="6" fill="#0F172A" stroke="#475569" stroke-width="1.5" />
+  <rect x="23" y="39" width="80" height="54" rx="3" fill="#1E293B" />
+  <!-- Window bar -->
+  <circle cx="29" cy="45" r="1.8" fill="#EF4444" />
+  <circle cx="35" cy="45" r="1.8" fill="#F59E0B" />
+  <circle cx="41" cy="45" r="1.8" fill="#22C55E" />
+  <!-- UI Wireframe cards -->
+  <rect x="28" y="52" width="70" height="12" rx="2" fill="#3B82F6" opacity="0.35" class="pulse" />
+  <rect x="28" y="68" width="21" height="19" rx="2" fill="#60A5FA" opacity="0.5" class="pulse2" />
+  <rect x="52.5" y="68" width="21" height="19" rx="2" fill="#38BDF8" opacity="0.4" class="pulse3" />
+  <rect x="77" y="68" width="21" height="19" rx="2" fill="#818CF8" opacity="0.45" class="pulse" />
+  <!-- Stand -->
+  <rect x="58" y="100" width="10" height="14" fill="#475569" />
+  <rect x="47" y="114" width="32" height="4" rx="2" fill="#64748B" />
+
+  <!-- Right Monitor (Code) -->
+  <rect x="120" y="34" width="92" height="66" rx="6" fill="#0F172A" stroke="#475569" stroke-width="1.5" />
+  <rect x="125" y="39" width="82" height="54" rx="3" fill="#0D1117" />
+  <!-- Code lines -->
+  <rect x="131" y="46" width="28" height="3.5" rx="1.5" fill="#60A5FA" class="pulse" />
+  <rect x="163" y="46" width="18" height="3.5" rx="1.5" fill="#94A3B8" opacity="0.6" />
+  <rect x="136" y="54" width="40" height="3.5" rx="1.5" fill="#22C55E" class="pulse2" />
+  <rect x="136" y="62" width="24" height="3.5" rx="1.5" fill="#A78BFA" class="pulse3" />
+  <rect x="164" y="62" width="30" height="3.5" rx="1.5" fill="#60A5FA" opacity="0.7" />
+  <rect x="136" y="70" width="48" height="3.5" rx="1.5" fill="#38BDF8" class="pulse" />
+  <rect x="131" y="78" width="22" height="3.5" rx="1.5" fill="#22C55E" class="pulse2" />
+  <!-- Blinking cursor -->
+  <rect x="156" y="77.5" width="4" height="5" fill="#22C55E" class="blink" />
+  <!-- Stand -->
+  <rect x="161" y="100" width="10" height="14" fill="#475569" />
+  <rect x="150" y="114" width="32" height="4" rx="2" fill="#64748B" />
+
+  <!-- Floating </> badge -->
+  <g class="float">
+    <rect x="182" y="14" width="34" height="24" rx="5" fill="#1E293B" stroke="#60A5FA" stroke-width="1.3" />
+    <text x="199" y="30" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">&lt;/&gt;</text>
+  </g>
+
+  <!-- Keyboard / Mouse -->
+  <rect x="74" y="136" width="62" height="6" rx="2" fill="#334155" />
+  <rect x="146" y="135" width="14" height="7" rx="3.5" fill="#475569" />
+</svg>
