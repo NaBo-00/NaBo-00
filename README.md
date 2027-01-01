@@ -18,8 +18,8 @@
   <a href="https://www.instagram.com/penpro.app" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://nabo-00.github.io/nabo.io/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-nabo--00.github.io-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  <a href="https://nabo-systems.vercel.app/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-nabo--systems.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://penproapp.com" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Website-penproapp.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PenPro Website" />
@@ -38,7 +38,7 @@
   <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; Building &amp; scaling <strong>PenPro</strong> — available on Web, iOS, and Android<br/>
   <img src="https://api.iconify.design/lucide/sparkles.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; Open to collaborating on <strong>AI-driven products</strong> and <strong>modern UX/UI experiences</strong><br/>
   <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; All of my public projects are available at <a href="https://github.com/NaBo-00">github.com/NaBo-00</a><br/>
-  <img src="https://api.iconify.design/lucide/terminal.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; Fun fact: <strong>There is no place like <code>127.0.0.1</code></strong>
+  <img src="https://api.iconify.design/lucide/terminal.svg?color=%2394A3B8" width="16" height="16" align="absmiddle" /> &bull; <strong>There is no place like <code>127.0.0.1</code></strong>
 </p>
 
 <br clear="both" />
