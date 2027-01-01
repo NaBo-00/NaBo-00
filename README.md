@@ -173,6 +173,5 @@ Interactive web game with a clean, responsive UI.
 ---
 
 <div align="center">
-  <p>Made by NaBo-00 | Copyright &copy; NaBo-00</p>
-  <p><img alt="NaBo-00 logo" src="./NaBo-00-logo.png" width="100" height="60" /></p>
+  <p>Made with <img src="https://api.iconify.design/mdi/heart.svg?color=%2360A5FA" width="14" height="14" align="absmiddle" alt="heart" /> by NaBo Systems | &copy; 2027 NaBo Systems</p>
 </div>
