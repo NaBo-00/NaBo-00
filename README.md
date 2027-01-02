@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  Tech Enthusiast &amp; Strategist · Problem Solver · Engineering Mindset · Innovation Driver · AI
+  Tech Enthusiast &amp; Strategist · Problem Solver · Engineering Mindset · Innovation Driver · Applied AI
 </p>
 
 <p align="center">
